@@ -78,4 +78,27 @@ SL NO. | CONSTRAINTS
 </html>
 
 PROBLEM DEFINATION 1.2 
- Design a semiautomatic number learning device which should be portable and cuboidal. it should weigh less than 500g and should display 0-10 numbers . this product should cost less than 3000 . the targeted age is 0-9
+ Design a semiautomatic number learning device which should be portable and cuboidal. it should weigh less than 500g and should display 0-9 numbers . this product should cost less than 3000 . the targeted age is 0-9.
+
+2.5 ESTABLISH FUNCTIONS 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+SL.no | FUNCTIONS
+-- | --
+1 | Display the given input
+2 | Store the input
+3 | Take one command
+4 | ON and OFF indicator
+
+<!--EndFragment-->
+</body>
+</html>[SL.no](http://sl.no/)	FUNCTIONS 
+1	Display the given input
+2	Store the input
+3	Take one command
+4	ON and OFF indicator
+
+ PROBELM DEFINATION 1.3 
+Design a semiautomatic number learning device which should be portable and cuboidal. it should weigh less than 500g and should display 0-9 numbers . this product should cost less than 3000 . the targeted age is 0-9. this should display the given input and store that input it should contain an on and off indicator and should accpet only one command.
